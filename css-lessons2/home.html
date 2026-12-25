@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Изучай CSS шаг за шагом: селекторы, цвета, отступы и основы верстки."
+    />
+    <title>CSS для начинающих</title>
+    <link rel="stylesheet" href="./home.css" />
+  </head>
+  <body class="home-page">
+    <nav class="nav" aria-label="Главная навигация">
+      <a class="brand" href="./home.html">CSS<span>.</span>School</a>
+      <a class="nav-link" href="./csstle2.html">Урок селекторов</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Мини-курс по веб-дизайну</p>
+          <h1>Научись создавать красивые сайты с <span>CSS</span></h1>
+          <p class="hero-text">
+            Простыми шагами познакомимся с селекторами, стилями и современными
+            возможностями каскадных таблиц.
+          </p>
+          <a class="btn primary" href="./csstle2.html">Начать урок</a>
+        </div>
+
+        <div class="code-card" aria-label="Пример CSS-кода">
+          <div class="code-dots"><i></i><i></i><i></i></div>
+          <pre><code><b>h1</b> {
+  <em>color</em>: #6c63ff;
+  <em>font-size</em>: 48px;
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="topics" aria-labelledby="topics-title">
+        <p class="eyebrow">Что ты изучишь</p>
+        <h2 id="topics-title">Основы CSS за три темы</h2>
+        <div class="topic-grid">
+          <article class="topic-card">
+            <span class="topic-number">01</span>
+            <h3>Селекторы</h3>
+            <p>Выбирай нужные элементы страницы по тегу, классу или идентификатору.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-number">02</span>
+            <h3>Стили</h3>
+            <p>Меняй цвета, размер текста, отступы и фон любого элемента.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-number">03</span>
+            <h3>Макет</h3>
+            <p>Располагай блоки в удобном порядке с помощью современных свойств CSS.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
