@@ -1,0 +1,13 @@
+h1 {
+    color: rgba(40, 136, 88, 0.467); 
+}
+
+.text-bold {
+    font-weight: bold;
+}
+.text-center {
+    text-align: center;
+}
+.text-red {
+    color: red;
+}
